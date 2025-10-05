@@ -26,7 +26,7 @@
 📌 Problem: Mental health support is often inaccessible or costly.
 ✅ Solution: Developed an AI chatbot with React.js, Node.js & Gemini AI, plus a **crisis intervention system** using Twilio SMS.
 🌟 Impact: Provided **accessible, immediate mental health support**.
-🏆 *Top 10 Finalist at Google DSC Hackathon (500+ participants).*
+🏆 *Top Finalist at Google GenAI exchange Hackathon.*
 
 🔹 **Flow** — *Productivity Mobile App*
 📌 Problem: Distractions and lack of focus reduce productivity.
